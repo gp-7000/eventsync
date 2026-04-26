@@ -1,0 +1,21 @@
+{
+  "overview": "EventSync is a smart event planner with real-time conflict detection. Schedule events, instantly see overlapping times, filter by date, and manage your calendar with a clean modern interface.",
+  "features": [
+    "Real-time conflict detection highlighting overlapping events",
+    "Event cards with color-coded borders and conflict/clear badges",
+    "Add Event form with inline validation",
+    "Event detail modal showing conflict relationships",
+    "Filter by date and sort by start time or duration",
+    "Pulse animations on conflict badges and smooth card entrance animations",
+    "Responsive 2-column grid layout for desktop and mobile"
+  ],
+  "category": "productivity",
+  "tags": [
+    "event-planner",
+    "calendar",
+    "conflict-detection",
+    "scheduling",
+    "productivity"
+  ],
+  "last_updated": "2026-04-25T16:47:38.705Z"
+}
